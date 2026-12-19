@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shadowuses26-hue.github.io/illusion-roll/sitemap.xml
